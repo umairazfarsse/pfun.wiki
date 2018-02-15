@@ -1,6 +1,7 @@
-```#Sample 1
+# Lab 03
 
-
+This lab is about understanding while loop
+```
 import turtle
 
 #User selected turtle graphics

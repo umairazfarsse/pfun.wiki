@@ -1,3 +1,6 @@
+# Lab 04
+
+This lab is about understanding functions and their parameters
 ```
 #Lab04 - Understanding Functions
 

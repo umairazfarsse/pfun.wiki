@@ -7,6 +7,9 @@ import turtle
 #User selected turtle graphics
 canvas=turtle.Canvas()
 tobi=turtle.Turtle()
+```
+You proceed from here
+```
 '''
 print("What shape do you want the turtle to have?\n1. turtle\n2. triangle\n3. classic")
 shape = input('Your answer is: ')
